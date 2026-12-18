@@ -1,0 +1,4 @@
+# VTN Labs - authorized ad sellers.
+# After creating your AdMob account, replace the line below with the exact
+# line AdMob shows you (Apps > View all apps > app-ads.txt), and remove the "#".
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

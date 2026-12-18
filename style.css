@@ -1,0 +1,25 @@
+:root{color-scheme:light dark;--bg:light-dark(#f4f0fc,#17131f);--card:light-dark(#fff,#221c2e);--ink:light-dark(#241f33,#f1ecff);--mut:light-dark(#6c6485,#a99fc8);--ac:light-dark(#6a4bf0,#b9a6ff);--line:light-dark(#e6dff5,#342b47)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,sans-serif}
+a{color:var(--ac)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;text-decoration:none;color:var(--ink)}
+.logo{width:28px;height:28px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.logo i{border-radius:6px}
+nav a{margin-left:16px;font-weight:700;text-decoration:none}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.08;margin:40px 0 12px;font-weight:900}
+h2{font-size:24px;margin:36px 0 8px;font-weight:900}
+h3{font-size:18px;margin:24px 0 4px}
+.lead{font-size:19px;color:var(--mut);max-width:620px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:28px 0}
+.app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.app .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:26px;font-weight:900;color:#fff;margin-bottom:12px}
+.app h3{margin:0 0 4px;font-size:20px}
+.app p{margin:0 0 12px;color:var(--mut)}
+.app a{font-weight:700;margin-right:14px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:8px 28px 28px;margin:24px 0}
+.doc p,.doc li{max-width:68ch}
+.meta{color:var(--mut);font-size:15px}
+footer{padding:32px 0 48px;color:var(--mut);font-size:15px}
